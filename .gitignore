@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Local datasets and generated data (review before committing)
+demographic.csv
+gad7.csv
+isi.csv
+phq9.csv
+pss.csv
+student_mental_health_*.csv
+fuzzy_model_predictions.csv
+final_model_comparison.csv
+model_error_analysis.csv
+Final_Project_Results/
+
+# Environment / editor
+.env
+.vscode/
+.DS_Store
